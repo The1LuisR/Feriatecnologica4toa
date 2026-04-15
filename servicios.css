@@ -1,0 +1,76 @@
+/* ===== PAGE HERO ===== */
+#page-hero {
+  padding: 160px 0 80px;
+  position: relative; z-index: 1;
+  border-bottom: 1px solid var(--border);
+}
+.page-tag {
+  font-family: 'Fira Code', monospace; font-size: 12px;
+  color: var(--accent2); letter-spacing: 0.15em;
+  margin-bottom: 20px; display: block;
+  animation: fadein 0.6s ease both;
+}
+.page-title {
+  font-size: clamp(48px, 7vw, 90px);
+  font-weight: 800; letter-spacing: -2px; line-height: 1;
+  margin-bottom: 20px;
+  animation: fadein 0.6s 0.1s ease both;
+}
+.page-title em { font-style: normal; background: linear-gradient(90deg, var(--accent), var(--accent2)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.page-sub { font-size: 18px; color: var(--muted); max-width: 480px; line-height: 1.7; animation: fadein 0.6s 0.2s ease both; }
+@keyframes fadein { from{opacity:0;transform:translateY(16px)} to{opacity:1;transform:translateY(0)} }
+
+/* ===== SERVICES GRID ===== */
+#services { padding: 100px 0; position: relative; z-index: 1; }
+.services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); }
+.service-card {
+  background: var(--bg2); padding: 48px 36px;
+  transition: background 0.3s; position: relative; overflow: hidden;
+}
+.service-card::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
+  transform: scaleX(0); transform-origin: left; transition: transform 0.4s;
+}
+.service-card:hover::before { transform: scaleX(1); }
+.service-card:hover { background: rgba(0,240,255,0.03); }
+.service-num { font-family: 'Fira Code', monospace; font-size: 11px; color: rgba(0,240,255,0.25); position: absolute; top: 24px; right: 24px; }
+.service-icon { font-size: 28px; margin-bottom: 24px; display: block; }
+.service-name { font-size: 20px; font-weight: 700; margin-bottom: 14px; letter-spacing: -0.3px; }
+.service-desc { font-size: 14px; color: var(--muted); line-height: 1.8; margin-bottom: 24px; }
+.service-tags { display: flex; gap: 8px; flex-wrap: wrap; }
+.service-tags span {
+  font-family: 'Fira Code', monospace; font-size: 10px;
+  padding: 3px 10px; border: 1px solid rgba(0,240,255,0.15);
+  background: rgba(0,240,255,0.05); color: var(--accent);
+  letter-spacing: 0.08em;
+}
+
+/* ===== PRICING ===== */
+#pricing { padding: 100px 0; background: var(--bg2); border-top: 1px solid var(--border); position: relative; z-index: 1; }
+.pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.pricing-card {
+  border: 1px solid var(--border); padding: 48px 36px;
+  display: flex; flex-direction: column; gap: 20px;
+  transition: border-color 0.3s; position: relative;
+}
+.pricing-card:hover { border-color: rgba(0,240,255,0.25); }
+.pricing-card.featured { border-color: rgba(123,47,255,0.4); background: rgba(123,47,255,0.04); }
+.plan-badge {
+  font-family: 'Fira Code', monospace; font-size: 10px;
+  padding: 4px 12px; background: rgba(123,47,255,0.15);
+  border: 1px solid rgba(123,47,255,0.3); color: var(--accent2);
+  text-transform: uppercase; letter-spacing: 0.1em;
+  display: inline-block; margin-bottom: -8px;
+}
+.plan-name { font-size: 22px; font-weight: 800; }
+.plan-price { font-family: 'Space Mono', monospace; font-size: 15px; color: var(--muted); }
+.plan-price span { font-size: 32px; font-weight: 700; color: var(--accent); }
+.plan-desc { font-size: 14px; color: var(--muted); line-height: 1.7; border-bottom: 1px solid var(--border); padding-bottom: 20px; }
+.plan-features { list-style: none; display: flex; flex-direction: column; gap: 12px; flex: 1; }
+.plan-features li { font-size: 14px; color: var(--text); display: flex; align-items: center; gap: 8px; }
+
+@media(max-width: 900px) {
+  .services-grid { grid-template-columns: 1fr; }
+  .pricing-grid { grid-template-columns: 1fr; }
+}

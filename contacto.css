@@ -1,0 +1,64 @@
+/* ===== PAGE HERO ===== */
+#page-hero { padding: 160px 0 80px; position: relative; z-index: 1; border-bottom: 1px solid var(--border); }
+.page-tag { font-family: 'Fira Code', monospace; font-size: 12px; color: var(--accent2); letter-spacing: 0.15em; margin-bottom: 20px; display: block; animation: fadein 0.6s ease both; }
+.page-title { font-size: clamp(40px, 6vw, 80px); font-weight: 800; letter-spacing: -2px; line-height: 1; margin-bottom: 20px; animation: fadein 0.6s 0.1s ease both; }
+.page-title em { font-style: normal; background: linear-gradient(90deg, var(--accent), var(--accent2)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.page-sub { font-size: 18px; color: var(--muted); max-width: 480px; line-height: 1.7; animation: fadein 0.6s 0.2s ease both; }
+@keyframes fadein { from{opacity:0;transform:translateY(16px)} to{opacity:1;transform:translateY(0)} }
+
+/* ===== CONTACT LAYOUT ===== */
+#contact { padding: 100px 0; position: relative; z-index: 1; }
+.contact-layout { display: grid; grid-template-columns: 1fr 1.6fr; gap: 80px; align-items: start; }
+
+/* INFO */
+.contact-info { display: flex; flex-direction: column; gap: 36px; }
+.info-block { display: flex; flex-direction: column; gap: 8px; border-bottom: 1px solid var(--border); padding-bottom: 28px; }
+.info-label { font-family: 'Fira Code', monospace; font-size: 10px; color: var(--accent2); text-transform: uppercase; letter-spacing: 0.15em; }
+.info-value { font-size: 16px; color: var(--text); text-decoration: none; transition: color 0.2s; line-height: 1.5; }
+a.info-value:hover { color: var(--accent); }
+
+.social-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.social-btn {
+  font-family: 'Space Mono', monospace; font-size: 11px;
+  padding: 8px 16px; border: 1px solid var(--border2);
+  color: var(--muted); text-decoration: none; text-transform: uppercase;
+  letter-spacing: 0.08em; transition: all 0.2s;
+}
+.social-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+/* FORM */
+.contact-form { display: flex; flex-direction: column; gap: 24px; }
+.form-group { display: flex; flex-direction: column; gap: 8px; }
+.form-group label { font-family: 'Fira Code', monospace; font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em; }
+.form-group input,
+.form-group select,
+.form-group textarea {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid var(--border2);
+  color: var(--text);
+  padding: 14px 18px;
+  font-family: 'Syne', sans-serif;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s;
+  width: 100%;
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus { border-color: var(--accent); }
+.form-group select option { background: #0a0f1a; }
+.form-group textarea { resize: vertical; min-height: 120px; }
+
+.success-msg {
+  margin-top: 16px;
+  padding: 16px 20px;
+  border: 1px solid rgba(0,240,255,0.3);
+  background: rgba(0,240,255,0.05);
+  color: var(--accent);
+  font-family: 'Fira Code', monospace;
+  font-size: 13px;
+}
+
+@media(max-width: 900px) {
+  .contact-layout { grid-template-columns: 1fr; gap: 48px; }
+}

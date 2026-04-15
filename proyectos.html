@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechSolutions RD ⚡ — Proyectos</title>
+<link rel="stylesheet" href="global.css">
+<link rel="stylesheet" href="proyectos.css">
+</head>
+<body>
+
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+<div class="orb orb1"></div>
+<div class="orb orb2"></div>
+<div class="orb orb3"></div>
+
+<nav>
+  <a href="index.html" class="nav-logo">⚡ Tech<span>Solutions</span> RD</a>
+  <ul class="nav-links">
+    <li><a href="servicios.html">Servicios</a></li>
+    <li><a href="proceso.html">Proceso</a></li>
+    <li><a href="equipo.html">Equipo</a></li>
+    <li><a href="proyectos.html">Proyectos</a></li>
+  </ul>
+  <a href="contacto.html" class="nav-cta">Cotizar ahora →</a>
+  <button class="nav-hamburger" id="nav-hamburger" aria-label="Abrir menú" aria-expanded="false">☰</button>
+</nav>
+
+<!-- MOBILE OVERLAY -->
+<div id="nav-mobile-overlay" class="nav-mobile-overlay">
+  <ul>
+    <li><a href="servicios.html">Servicios</a></li>
+    <li><a href="proceso.html">Proceso</a></li>
+    <li><a href="equipo.html">Equipo</a></li>
+    <li><a href="proyectos.html">Proyectos</a></li>
+  </ul>
+  <a href="contacto.html" class="mobile-cta">Cotizar ahora →</a>
+</div>
+
+<section id="page-hero">
+  <div class="container">
+    <div class="page-tag">// proyectos.html</div>
+    <h1 class="page-title">Lo que hemos <em>construido</em></h1>
+    <p class="page-sub">Proyectos reales, impacto medible. Cada línea de código con un propósito.</p>
+  </div>
+</section>
+
+<section id="filter-bar">
+  <div class="container">
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="web">Web</button>
+      <button class="filter-btn" data-filter="mobile">Mobile</button>
+      <button class="filter-btn" data-filter="ai">IA</button>
+      <button class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="container">
+    <div class="projects-grid">
+
+      <div class="project-card featured reveal" data-cat="ecommerce web">
+        <div class="project-meta">
+          <span class="project-tag">E-Commerce · Web</span>
+          <span class="project-year">2024</span>
+        </div>
+        <div class="project-name">MarketRD</div>
+        <p class="project-desc">Plataforma de comercio electrónico para PYMES dominicanas. Más de 200 vendedores activos y procesamiento de pagos locales e internacionales con integración a bancos dominicanos.</p>
+        <div class="project-results">
+          <div class="result-item"><span class="result-num">200+</span><span class="result-label">Vendedores</span></div>
+          <div class="result-item"><span class="result-num">5K+</span><span class="result-label">Productos</span></div>
+          <div class="result-item"><span class="result-num">98%</span><span class="result-label">Uptime</span></div>
+        </div>
+        <div class="project-stack">
+          <span>Next.js</span><span>Stripe</span><span>PostgreSQL</span><span>Redis</span><span>AWS</span>
+        </div>
+        <div class="project-arrow">↗</div>
+      </div>
+
+      <div class="project-card reveal" data-cat="web">
+        <div class="project-meta">
+          <span class="project-tag">SaaS · Web App</span>
+          <span class="project-year">2024</span>
+        </div>
+        <div class="project-name">AgendaPro</div>
+        <p class="project-desc">Sistema de gestión de citas para clínicas y salones. Notificaciones automáticas por WhatsApp y SMS, panel de control en tiempo real y reportes de ingresos.</p>
+        <div class="project-results">
+          <div class="result-item"><span class="result-num">50+</span><span class="result-label">Negocios</span></div>
+          <div class="result-item"><span class="result-num">3K+</span><span class="result-label">Citas/mes</span></div>
+        </div>
+        <div class="project-stack">
+          <span>React</span><span>Node.js</span><span>Firebase</span><span>Twilio</span>
+        </div>
+        <div class="project-arrow">↗</div>
+      </div>
+
+      <div class="project-card reveal" data-cat="mobile">
+        <div class="project-meta">
+          <span class="project-tag">Mobile · Android & iOS</span>
+          <span class="project-year">2023</span>
+        </div>
+        <div class="project-name">FleetTrack</div>
+        <p class="project-desc">Rastreo GPS en tiempo real para flotas de vehículos. Dashboard web + app móvil con alertas inteligentes por velocidad, ruta y combustible.</p>
+        <div class="project-results">
+          <div class="result-item"><span class="result-num">150+</span><span class="result-label">Vehículos</span></div>
+          <div class="result-item"><span class="result-num">30%</span><span class="result-label">Ahorro combustible</span></div>
+        </div>
+        <div class="project-stack">
+          <span>Flutter</span><span>Python</span><span>AWS</span><span>MQTT</span>
+        </div>
+        <div class="project-arrow">↗</div>
+      </div>
+
+      <div class="project-card reveal" data-cat="ai">
+        <div class="project-meta">
+          <span class="project-tag">AI · Chatbot</span>
+          <span class="project-year">2025</span>
+        </div>
+        <div class="project-name">SoporteIA</div>
+        <p class="project-desc">Asistente virtual inteligente para soporte al cliente. Integrado en WhatsApp Business, reduce el 60% de tickets humanos y responde 24/7 sin descanso.</p>
+        <div class="project-results">
+          <div class="result-item"><span class="result-num">60%</span><span class="result-label">Menos tickets</span></div>
+          <div class="result-item"><span class="result-num">24/7</span><span class="result-label">Disponible</span></div>
+        </div>
+        <div class="project-stack">
+          <span>Python</span><span>FastAPI</span><span>LLM API</span><span>WhatsApp API</span>
+        </div>
+        <div class="project-arrow">↗</div>
+      </div>
+
+      <div class="project-card reveal" data-cat="web ecommerce">
+        <div class="project-meta">
+          <span class="project-tag">ERP · Web</span>
+          <span class="project-year">2024</span>
+        </div>
+        <div class="project-name">GestorRD</div>
+        <p class="project-desc">Sistema ERP completo para empresas medianas. Módulos de inventario, facturación electrónica compatible con la DGII, RRHH y reportes financieros.</p>
+        <div class="project-results">
+          <div class="result-item"><span class="result-num">12</span><span class="result-label">Módulos</span></div>
+          <div class="result-item"><span class="result-num">DGII</span><span class="result-label">Compatible</span></div>
+        </div>
+        <div class="project-stack">
+          <span>Laravel</span><span>Vue.js</span><span>MySQL</span><span>PDF</span>
+        </div>
+        <div class="project-arrow">↗</div>
+      </div>
+
+      <div class="project-card reveal" data-cat="mobile ai">
+        <div class="project-meta">
+          <span class="project-tag">Health · Mobile</span>
+          <span class="project-year">2025</span>
+        </div>
+        <div class="project-name">MedCheck</div>
+        <p class="project-desc">App de salud que usa IA para analizar síntomas y agendar citas con médicos locales. Historial clínico digital y recordatorios de medicamentos.</p>
+        <div class="project-results">
+          <div class="result-item"><span class="result-num">1K+</span><span class="result-label">Usuarios</span></div>
+          <div class="result-item"><span class="result-num">30+</span><span class="result-label">Médicos</span></div>
+        </div>
+        <div class="project-stack">
+          <span>Flutter</span><span>Python</span><span>Supabase</span><span>OpenAI</span>
+        </div>
+        <div class="project-arrow">↗</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="cta-strip">
+  <div class="container">
+    <div class="cta-inner reveal">
+      <div class="cta-text">
+        <h2>¿Tienes una idea? <em>Hagámosla realidad.</em></h2>
+        <p>Tu proyecto podría ser el próximo en esta lista.</p>
+      </div>
+      <a href="contacto.html" class="btn-primary">Iniciar proyecto →</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">⚡ Tech<span>Solutions</span> RD</div>
+  <div class="footer-copy">© 2025 TechSolutions RD · Hecho con ❤️ en la isla</div>
+  <div class="footer-links">
+    <a href="servicios.html">Servicios</a>
+    <a href="equipo.html">Equipo</a>
+    <a href="proyectos.html">Proyectos</a>
+    <a href="contacto.html">Contacto</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="proyectos.js"></script>
+</body>
+</html>

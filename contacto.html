@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechSolutions RD ⚡ — Contacto</title>
+<link rel="stylesheet" href="global.css">
+<link rel="stylesheet" href="contacto.css">
+</head>
+<body>
+
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+<div class="orb orb1"></div>
+<div class="orb orb2"></div>
+<div class="orb orb3"></div>
+
+<nav>
+  <a href="index.html" class="nav-logo">⚡ Tech<span>Solutions</span> RD</a>
+  <ul class="nav-links">
+    <li><a href="servicios.html">Servicios</a></li>
+    <li><a href="proceso.html">Proceso</a></li>
+    <li><a href="equipo.html">Equipo</a></li>
+    <li><a href="proyectos.html">Proyectos</a></li>
+  </ul>
+  <a href="contacto.html" class="nav-cta">Cotizar ahora →</a>
+  <button class="nav-hamburger" id="nav-hamburger" aria-label="Abrir menú" aria-expanded="false">☰</button>
+</nav>
+
+<!-- MOBILE OVERLAY -->
+<div id="nav-mobile-overlay" class="nav-mobile-overlay">
+  <ul>
+    <li><a href="servicios.html">Servicios</a></li>
+    <li><a href="proceso.html">Proceso</a></li>
+    <li><a href="equipo.html">Equipo</a></li>
+    <li><a href="proyectos.html">Proyectos</a></li>
+  </ul>
+  <a href="contacto.html" class="mobile-cta">Cotizar ahora →</a>
+</div>
+
+<section id="page-hero">
+  <div class="container">
+    <div class="page-tag">// contacto.html</div>
+    <h1 class="page-title">Hablemos de tu <em>proyecto</em></h1>
+    <p class="page-sub">Cuéntanos tu idea. Respondemos en menos de 24 horas.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="contact-layout">
+
+      <div class="contact-info reveal">
+        <div class="info-block">
+          <div class="info-label">// Email</div>
+          <a href="mailto:hola@techsolutionsrd.com" class="info-value">hola@techsolutionsrd.com</a>
+        </div>
+        <div class="info-block">
+          <div class="info-label">// WhatsApp</div>
+          <a href="https://wa.me/18091234567" class="info-value">+1 (809) 123-4567</a>
+        </div>
+        <div class="info-block">
+          <div class="info-label">// Ubicación</div>
+          <div class="info-value">Santo Domingo, República Dominicana</div>
+        </div>
+        <div class="info-block">
+          <div class="info-label">// Horario</div>
+          <div class="info-value">Lun–Vie: 8:00am – 6:00pm AST</div>
+        </div>
+        <div class="social-row">
+          <a href="#" class="social-btn">Youtuve</a>
+          <a href="#" class="social-btn">LinkedIn</a>
+          <a href="#" class="social-btn">Instagram</a>
+        </div>
+      </div>
+<div class="contact-form reveal">
+
+  <div class="contact-form reveal">
+
+    <form class="contact-form reveal"
+      action="https://formsubmit.co/albertluisburgosrondon@gmail.com"
+      method="POST">
+
+  <!-- evita spam -->
+  <input type="hidden" name="_captcha" value="false">
+
+  <input type="hidden" name="_subject" value="Nuevo mensaje desde la web ⚡">
+
+  <div class="form-group">
+    <label>Nombre completo</label>
+    <input type="text" name="nombre" placeholder="Tu nombre" required>
+  </div>
+
+  <div class="form-group">
+    <label>Correo electrónico</label>
+    <input type="email" name="email" placeholder="tu@email.com" required>
+  </div>
+
+  <div class="form-group">
+    <label>Tipo de proyecto</label>
+    <select name="tipo" required>
+      <option value="">Selecciona una opción</option>
+      <option>Desarrollo Web</option>
+      <option>App Móvil</option>
+      <option>E-Commerce</option>
+      <option>Inteligencia Artificial</option>
+      <option>Cloud / DevOps</option>
+      <option>Otro</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label>Presupuesto aproximado</label>
+    <select name="presupuesto" required>
+      <option value="">Selecciona un rango</option>
+      <option>Menos de $500 USD</option>
+      <option>$500 – $1,000 USD</option>
+      <option>$1,000 – $3,000 USD</option>
+      <option>$3,000 – $10,000 USD</option>
+      <option>Más de $10,000 USD</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label>Cuéntanos sobre tu proyecto</label>
+    <textarea name="mensaje" rows="5" placeholder="Describe tu idea..." required></textarea>
+  </div>
+
+  <button class="btn-primary" style="width:100%;">
+    Enviar mensaje →
+  </button>
+
+</form>
+  
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">⚡ Tech<span>Solutions</span> RD</div>
+  <div class="footer-copy">© 2025 TechSolutions RD · Hecho con ❤️ en la isla</div>
+  <div class="footer-links">
+    <a href="servicios.html">Servicios</a>
+    <a href="equipo.html">Equipo</a>
+    <a href="proyectos.html">Proyectos</a>
+    <a href="contacto.html">Contacto</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+function handleSubmit() {
+
+  const mensaje = document.getElementById("mensaje").value.trim();
+  const boton = document.querySelector(".btn-primary");
+
+  if (!mensaje) {
+    alert("❌ Escribe un mensaje");
+    return;
+  }
+
+  boton.disabled = true;
+  boton.innerText = "Enviando...";
+
+  const formData = new FormData();
+  formData.append("mensaje", mensaje);
+
+  fetch("https://formspree.io/f/xaqlggrp", {
+    method: "POST",
+    body: formData,
+    headers: {
+      "Accept": "application/json"
+    }
+  })
+  .then(res => {
+
+    if (res.ok) {
+
+      document.getElementById("form-success").style.display = "block";
+
+      boton.innerText = "✓ Enviado";
+      boton.style.background = "#22c55e";
+
+      document.getElementById("mensaje").value = "";
+
+    } else {
+      throw new Error("Error Formspree");
+    }
+
+  })
+  .catch(err => {
+
+    console.log(err);
+    alert("❌ NO SE PUDO ENVIAR");
+
+    boton.disabled = false;
+    boton.innerText = "Enviar mensaje →";
+
+  });
+
+  
+}
+
+</script>
+</body>
+</html>

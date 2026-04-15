@@ -1,0 +1,61 @@
+/* ===== PAGE HERO ===== */
+#page-hero { padding: 160px 0 80px; position: relative; z-index: 1; border-bottom: 1px solid var(--border); }
+.page-tag { font-family: 'Fira Code', monospace; font-size: 12px; color: var(--accent2); letter-spacing: 0.15em; margin-bottom: 20px; display: block; animation: fadein 0.6s ease both; }
+.page-title { font-size: clamp(48px, 7vw, 90px); font-weight: 800; letter-spacing: -2px; line-height: 1; margin-bottom: 20px; animation: fadein 0.6s 0.1s ease both; }
+.page-title em { font-style: normal; background: linear-gradient(90deg, var(--accent), var(--accent2)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.page-sub { font-size: 18px; color: var(--muted); max-width: 480px; line-height: 1.7; animation: fadein 0.6s 0.2s ease both; }
+@keyframes fadein { from{opacity:0;transform:translateY(16px)} to{opacity:1;transform:translateY(0)} }
+
+/* ===== FILTER BAR ===== */
+#filter-bar { padding: 40px 0 0; position: relative; z-index: 1; }
+.filters { display: flex; gap: 8px; flex-wrap: wrap; }
+.filter-btn {
+  font-family: 'Space Mono', monospace; font-size: 11px;
+  padding: 8px 20px; letter-spacing: 0.1em; text-transform: uppercase;
+  background: transparent; border: 1px solid var(--border2);
+  color: var(--muted); cursor: none; transition: all 0.2s;
+}
+.filter-btn:hover { border-color: var(--accent); color: var(--accent); }
+.filter-btn.active { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+
+/* ===== PROJECTS ===== */
+#projects { padding: 60px 0 100px; position: relative; z-index: 1; }
+.projects-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+.project-card {
+  border: 1px solid var(--border); padding: 44px 40px;
+  position: relative; overflow: hidden;
+  transition: all 0.3s; display: flex; flex-direction: column; gap: 20px;
+}
+.project-card:hover { border-color: rgba(0,240,255,0.25); transform: translateY(-4px); }
+.project-card.featured { background: linear-gradient(135deg, rgba(123,47,255,0.05), rgba(0,240,255,0.03)); border-color: rgba(123,47,255,0.25); }
+.project-card.hidden { display: none; }
+
+.project-meta { display: flex; align-items: center; justify-content: space-between; }
+.project-tag { font-family: 'Fira Code', monospace; font-size: 10px; padding: 4px 10px; border: 1px solid var(--border); color: var(--muted); text-transform: uppercase; letter-spacing: 0.12em; }
+.project-year { font-family: 'Fira Code', monospace; font-size: 11px; color: var(--muted); }
+
+.project-name { font-size: 28px; font-weight: 800; letter-spacing: -0.5px; }
+.project-desc { font-size: 14px; color: var(--muted); line-height: 1.8; flex: 1; }
+
+.project-results { display: flex; gap: 28px; padding: 16px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.result-item { display: flex; flex-direction: column; gap: 4px; }
+.result-num { font-family: 'Space Mono', monospace; font-size: 22px; font-weight: 700; color: var(--accent); }
+.result-label { font-size: 11px; color: var(--muted); }
+
+.project-stack { display: flex; gap: 8px; flex-wrap: wrap; }
+.project-stack span { font-family: 'Fira Code', monospace; font-size: 10px; padding: 3px 10px; background: rgba(0,240,255,0.06); border: 1px solid rgba(0,240,255,0.15); color: var(--accent); letter-spacing: 0.08em; }
+
+.project-arrow { position: absolute; top: 36px; right: 36px; font-size: 20px; color: var(--muted); transition: color 0.2s, transform 0.2s; }
+.project-card:hover .project-arrow { color: var(--accent); transform: translate(3px,-3px); }
+
+/* ===== CTA STRIP ===== */
+#cta-strip { padding: 80px 0; background: var(--bg2); border-top: 1px solid var(--border); position: relative; z-index: 1; }
+.cta-inner { display: flex; align-items: center; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
+.cta-text h2 { font-size: clamp(26px, 3.5vw, 40px); font-weight: 800; letter-spacing: -0.8px; }
+.cta-text h2 em { font-style: normal; background: linear-gradient(90deg, var(--accent), var(--accent2)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.cta-text p { font-size: 16px; color: var(--muted); margin-top: 8px; }
+
+@media(max-width: 900px) {
+  .projects-grid { grid-template-columns: 1fr; }
+  .cta-inner { flex-direction: column; text-align: center; }
+}
